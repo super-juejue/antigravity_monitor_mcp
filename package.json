@@ -10,7 +10,9 @@
     "build": "npm run build:app && npm run build:server",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "install:plugin": "node scripts/install-plugin.mjs"
+    "install:plugin": "node scripts/install-plugin.mjs",
+    "install:plugin:copy": "node scripts/install-plugin.mjs --copy",
+    "uninstall:plugin": "node scripts/install-plugin.mjs --uninstall"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",

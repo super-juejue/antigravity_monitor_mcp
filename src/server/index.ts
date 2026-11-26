@@ -46,10 +46,30 @@ function resolveDefaultDataDir(): string {
   return path.join(os.homedir(), ".gemini", "antigravity", "plugin_data", "antigravity-monitor");
 }
 
+function printHelpAndExit(): never {
+  console.log(
+    [
+      "Antigravity Usage Monitor (MCP App Server)",
+      "",
+      "Usage:",
+      "  antigravity-monitor [--data-dir=<path>] [--antigravity-dir=<path>] [--html=<path>]",
+      "",
+      "Options:",
+      "  --data-dir=<path>         Directory for persisted plugin preferences",
+      "  --antigravity-dir=<path>  Override Antigravity data directory (default: ~/.gemini/antigravity)",
+      "  --html=<path>             Override bundled MCP App HTML file (dev hot-reload)",
+      "  -h, --help                Show this help message and exit",
+    ].join("\n"),
+  );
+  process.exit(0);
+}
+
 function parseCliArgs(argv: string[]): MonitorServerOptions {
   const opts: MonitorServerOptions = {};
   for (const arg of argv) {
-    if (arg.startsWith("--data-dir=") || arg.startsWith("--data_dir=")) {
+    if (arg === "-h" || arg === "--help") {
+      printHelpAndExit();
+    } else if (arg.startsWith("--data-dir=") || arg.startsWith("--data_dir=")) {
       opts.dataDir = arg.slice(arg.indexOf("=") + 1);
     } else if (arg.startsWith("--antigravity-dir=") || arg.startsWith("--antigravity_dir=")) {
       opts.antigravityDir = arg.slice(arg.indexOf("=") + 1);

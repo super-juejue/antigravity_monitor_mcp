@@ -10,7 +10,13 @@ find_node() {
     return 0
   fi
 
-  for candidate in /opt/homebrew/bin/node /usr/local/bin/node /usr/bin/node; do
+  for candidate in \
+    /opt/homebrew/bin/node \
+    /usr/local/bin/node \
+    /usr/bin/node \
+    "${HOME}/.volta/bin/node" \
+    "${HOME}/.asdf/shims/node" \
+    "${HOME}/.local/share/mise/shims/node"; do
     if [ -x "$candidate" ]; then
       echo "$candidate"
       return 0
@@ -26,13 +32,28 @@ find_node() {
     fi
   fi
 
+  if [ -d "${HOME}/.fnm/node-versions" ]; then
+    local latest_fnm
+    latest_fnm="$(ls -1d "${HOME}/.fnm/node-versions"/v* 2>/dev/null | sort -V | tail -n 1 || true)"
+    if [ -n "$latest_fnm" ] && [ -x "${latest_fnm}/installation/bin/node" ]; then
+      echo "${latest_fnm}/installation/bin/node"
+      return 0
+    fi
+  fi
+
   return 1
 }
 
 NODE_BIN="$(find_node || true)"
 if [ -z "$NODE_BIN" ]; then
-  echo "antigravity-monitor: Node.js (>= 22) not found in PATH or standard locations." >&2
+  echo "antigravity-monitor: Node.js (>= 22.5) not found in PATH or standard locations." >&2
   exit 1
 fi
 
-exec "$NODE_BIN" --no-warnings "${PLUGIN_ROOT}/dist/server.mjs" "$@"
+SERVER_ENTRY="${PLUGIN_ROOT}/dist/server.mjs"
+if [ ! -f "$SERVER_ENTRY" ]; then
+  echo "antigravity-monitor: Built server not found at ${SERVER_ENTRY}. Run 'npm install && npm run build' inside ${PLUGIN_ROOT}." >&2
+  exit 1
+fi
+
+exec "$NODE_BIN" --no-warnings "$SERVER_ENTRY" "$@"
