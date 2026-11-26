@@ -16,12 +16,41 @@
 
   <p>
     <a href="#quick-start">Quick Start</a> ·
+    <a href="#preview">Preview</a> ·
     <a href="#features">Features</a> ·
     <a href="#usage">Usage</a> ·
     <a href="#privacy">Privacy</a> ·
     <a href="#reference">Reference</a>
   </p>
+
+  <br />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/screenshots/overview-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/screenshots/overview-light.png" />
+    <img src="./assets/screenshots/overview-dark.png" alt="Antigravity Monitor MCP Overview Dashboard" width="100%" />
+  </picture>
 </div>
+
+---
+
+## Preview
+
+<table>
+  <tr>
+    <td width="64%" align="center" valign="top">
+      <img src="./assets/screenshots/overview-light.png" alt="Light Mode Overview" width="100%" /><br />
+      <sub><strong>Adaptive Light Mode</strong> — auto-syncs with Antigravity host theme</sub>
+      <br /><br />
+      <img src="./assets/screenshots/tools-storage-dark.png" alt="Tools and Local Storage" width="100%" /><br />
+      <sub><strong>Tools & Local Storage</strong> — tool call frequency &amp; disk footprint</sub>
+    </td>
+    <td width="36%" align="center" valign="top">
+      <img src="./assets/screenshots/side-pane-dark.png" alt="Auxiliary Side Pane View" width="100%" /><br />
+      <sub><strong>Side Pane (<code>aux_pane</code>)</strong> — compact 2×2 KPIs &amp; Attach Snapshot</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
