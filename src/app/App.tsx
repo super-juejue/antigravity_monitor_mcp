@@ -52,7 +52,7 @@ function BrandMark() {
     <img
       className="brand-icon"
       src={brandLogoUrl}
-      alt="Antigravity Usage Monitor logo"
+      alt="Antigravity Monitor MCP logo"
     />
   );
 }
@@ -327,7 +327,7 @@ export function App() {
           <BrandMark />
           <div className="brand-copy">
             <div className="brand-title-row">
-              <h1>Antigravity Usage Monitor</h1>
+              <h1>Antigravity Monitor MCP</h1>
               {data && (
                 <span className={`live-pill ${data.overview.activeSessions > 0 ? "active" : ""}`}>
                   <span className="live-dot" />

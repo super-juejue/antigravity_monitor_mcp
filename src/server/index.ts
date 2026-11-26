@@ -49,7 +49,7 @@ function resolveDefaultDataDir(): string {
 function printHelpAndExit(): never {
   console.log(
     [
-      "Antigravity Usage Monitor (MCP App Server)",
+      "Antigravity Monitor MCP (MCP App Server)",
       "",
       "Usage:",
       "  antigravity-monitor [--data-dir=<path>] [--antigravity-dir=<path>] [--html=<path>]",
@@ -114,7 +114,7 @@ export function createMonitorServer(options: MonitorServerOptions = {}): McpServ
     "usage-monitor-app",
     APP_RESOURCE_URI,
     {
-      title: "Antigravity Usage Monitor",
+      title: "Antigravity Monitor MCP",
       description: "Interactive dashboard monitoring local Antigravity Desktop usage.",
       mimeType: APP_MIME_TYPE,
       _meta: {
@@ -157,9 +157,9 @@ export function createMonitorServer(options: MonitorServerOptions = {}): McpServ
   server.registerTool(
     "open_usage_monitor",
     {
-      title: "Usage Monitor",
+      title: "Monitor",
       description:
-        "Open the interactive Antigravity Desktop usage monitor dashboard showing token usage, cache hit rate, model breakdown, active sessions, subagent rollups, and tool statistics.",
+        "Open the interactive Antigravity Monitor MCP dashboard showing token usage, cache hit rate, model breakdown, active sessions, subagent rollups, and tool statistics.",
       inputSchema: {
         range: TIME_RANGE_SCHEMA.optional().describe("Time window: 24h, 7d, 30d, or all."),
         view: VIEW_SCHEMA.optional().describe(
@@ -173,8 +173,8 @@ export function createMonitorServer(options: MonitorServerOptions = {}): McpServ
         },
         "com.google.antigravity/ui": {
           entrypoints: [
-            { type: "aux_pane", title: "Usage Monitor" },
-            { type: "global", title: "Usage Monitor" },
+            { type: "aux_pane", title: "Monitor" },
+            { type: "global", title: "Monitor" },
           ],
         },
       },

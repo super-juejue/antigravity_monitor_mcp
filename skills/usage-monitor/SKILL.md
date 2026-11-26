@@ -3,7 +3,7 @@ name: usage-monitor
 description: Monitor local Antigravity Desktop token consumption, cache efficiency, model usage, active sessions, subagent rollups, tool frequency, and local disk footprint using the Antigravity Monitor MCP App.
 ---
 
-# Antigravity Usage Monitor
+# Antigravity Monitor MCP
 
 Use the `antigravity-monitor` MCP server tools whenever the user asks about their Antigravity Desktop usage, token spend, cache hit rate, model breakdown, active sessions, or local storage consumption.
 

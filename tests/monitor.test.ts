@@ -244,8 +244,8 @@ describe("MCP server integration", () => {
       "com.google.antigravity/ui"
     ] as { entrypoints: Array<{ type: string; title: string }> };
     expect(agUiMeta.entrypoints).toEqual([
-      { type: "aux_pane", title: "Usage Monitor" },
-      { type: "global", title: "Usage Monitor" },
+      { type: "aux_pane", title: "Monitor" },
+      { type: "global", title: "Monitor" },
     ]);
 
     const appOnlyTool = toolsRes.tools.find((t) => t.name === "app_get_dashboard_data");

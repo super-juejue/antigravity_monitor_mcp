@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="./assets/logo.png" alt="Antigravity Usage Monitor" width="120" height="120" />
-  <h1>Antigravity Usage Monitor</h1>
+  <img src="./assets/logo.png" alt="Antigravity Monitor MCP" width="120" height="120" />
+  <h1>Antigravity Monitor MCP</h1>
   <p>
     <strong>Local-first MCP App for real-time Antigravity Desktop telemetry.</strong><br />
     Track tokens, cache efficiency, models, subagent rollups, tool calls, and storage—100% on-device.
@@ -47,7 +47,7 @@
 Copy and paste this prompt into **Antigravity Desktop**:
 
 ```text
-Install the Antigravity Usage Monitor plugin from https://github.com/super-juejue/antigravity_monitor_mcp.git: clone it into ~/.gemini/config/plugins/antigravity-monitor, verify Node.js >= 22.5, run `npm install && npm run build`, and refresh the `antigravity-monitor_monitor` MCP server so I can open Usage Monitor from the sidebar.
+Install the Antigravity Monitor MCP plugin from https://github.com/super-juejue/antigravity_monitor_mcp.git: clone it into ~/.gemini/config/plugins/antigravity-monitor, verify Node.js >= 22.5, run `npm install && npm run build`, and refresh the `antigravity-monitor_monitor` MCP server so I can open Monitor from the sidebar.
 ```
 
 ### 2. Manual Install
@@ -80,11 +80,11 @@ npm run install:plugin:copy  # Copy standalone bundle
 
 ## Usage
 
-Open **Usage Monitor** from any of three native entrypoints:
+Open **Monitor** from any of three native entrypoints:
 
-1. **Left Sidebar** — Click **Usage Monitor** for the full-page view.
-2. **Side Pane** — Click **`+`** in the auxiliary pane and select **Usage Monitor** *(supports **Attach Snapshot** to chat)*.
-3. **Chat** — Ask naturally: *"Open Usage Monitor for the last 7 days"* or *"What's my cache hit rate today?"*
+1. **Left Sidebar** — Click **Monitor** for the full-page view.
+2. **Side Pane** — Click **`+`** in the auxiliary pane and select **Monitor** *(supports **Attach Snapshot** to chat)*.
+3. **Chat** — Ask naturally: *"Open Monitor for the last 7 days"* or *"What's my cache hit rate today?"*
 
 > **Not showing up right away?** Open **Settings → MCP Servers**, refresh `antigravity-monitor_monitor`, or reload the window (`Cmd + R` / `Ctrl + R`).
 
@@ -134,7 +134,7 @@ Then restart `antigravity-monitor_monitor` from **Settings → MCP Servers**.
 
 #### Uninstall
 
-Disable/uninstall from **Skills & Customizations → Antigravity Monitor**, or run:
+Disable/uninstall from **Skills & Customizations → Monitor**, or run:
 
 ```bash
 rm -rf ~/.gemini/config/plugins/antigravity-monitor
