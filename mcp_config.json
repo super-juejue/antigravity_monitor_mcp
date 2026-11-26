@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "monitor": {
+      "command": "bash",
+      "args": [
+        "${PLUGIN_ROOT}/bin/antigravity-monitor",
+        "--data-dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}
