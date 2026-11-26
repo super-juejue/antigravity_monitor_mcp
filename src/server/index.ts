@@ -343,11 +343,16 @@ async function main() {
   await server.connect(transport);
 }
 
-const isDirectExecution =
-  process.argv[1] &&
-  path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url));
+function isDirectMainModule(): boolean {
+  if (!process.argv[1]) return false;
+  try {
+    return fs.realpathSync(process.argv[1]) === fs.realpathSync(fileURLToPath(import.meta.url));
+  } catch {
+    return path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url));
+  }
+}
 
-if (isDirectExecution) {
+if (isDirectMainModule()) {
   main().catch((err) => {
     console.error("[antigravity-monitor] Fatal error:", err);
     process.exit(1);
