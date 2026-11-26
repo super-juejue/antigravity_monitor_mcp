@@ -69,10 +69,10 @@ body,
 }
 
 .brand-icon {
-  width: 24px;
-  height: 24px;
+  width: 28px;
+  height: 28px;
   flex-shrink: 0;
-  color: var(--ag-text);
+  object-fit: contain;
 }
 
 .brand-title-row {

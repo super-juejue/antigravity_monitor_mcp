@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useApp, useHostStyles } from "@modelcontextprotocol/ext-apps/react";
+import brandLogoUrl from "../../assets/logo.png";
 import type {
   DashboardPayload,
   DashboardView,
@@ -48,25 +49,11 @@ function mapInitialViewToTab(view?: DashboardView): PrimaryTab {
 
 function BrandMark() {
   return (
-    <svg className="brand-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-      <polygon
-        points="16,3 28,25 4,25"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinejoin="round"
-        opacity="0.9"
-      />
-      <ellipse
-        cx="16"
-        cy="17"
-        rx="11"
-        ry="5.5"
-        stroke="#38BDF8"
-        strokeWidth="1.8"
-        transform="rotate(-22 16 17)"
-      />
-      <circle cx="16" cy="17" r="2.6" fill="#10B981" />
-    </svg>
+    <img
+      className="brand-icon"
+      src={brandLogoUrl}
+      alt="Antigravity Usage Monitor logo"
+    />
   );
 }
 

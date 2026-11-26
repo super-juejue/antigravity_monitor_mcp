@@ -1,6 +1,12 @@
-# Antigravity Usage Monitor (MCP App)
+<p align="center">
+  <img src="./assets/logo.png" alt="Antigravity Usage Monitor Logo" width="128" height="128" />
+</p>
 
-An official-pattern **Antigravity MCP App** plugin (implementing [MCP Apps / SEP-1865](https://github.com/modelcontextprotocol/ext-apps) and Antigravity UI extensions) for monitoring local **Antigravity Desktop** usage—100% on-device and read-only.
+<h1 align="center">Antigravity Usage Monitor (MCP App)</h1>
+
+<p align="center">
+  An official-pattern <strong>Antigravity MCP App</strong> plugin (implementing <a href="https://github.com/modelcontextprotocol/ext-apps">MCP Apps / SEP-1865</a> and Antigravity UI extensions) for monitoring local <strong>Antigravity Desktop</strong> usage—100% on-device and read-only.
+</p>
 
 ## Features
 
@@ -194,7 +200,7 @@ The server honors the `ANTIGRAVITY_MONITOR_HTML` environment variable so you can
 antigravity_monitor_mcp/
 ├── plugin.json                  # Official Antigravity plugin manifest
 ├── mcp_config.json              # MCP server config using ${PLUGIN_ROOT} & ${PLUGIN_DATA}
-├── assets/logo.svg              # High-contrast vector plugin icon
+├── assets/logo.png              # Transparent mascot plugin icon (512x512)
 ├── bin/antigravity-monitor      # Node.js launcher (resolves PATH / Homebrew / nvm / fnm / volta / asdf / mise)
 ├── skills/usage-monitor/        # Companion agent skill
 ├── src/
