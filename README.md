@@ -42,6 +42,16 @@
 
 **Requirements:** Antigravity Desktop · Node.js `>= 22.5` · macOS / Linux / WSL
 
+### 1. One-Prompt Install *(Recommended)*
+
+Copy and paste this prompt into **Antigravity Desktop**:
+
+```text
+Install the Antigravity Usage Monitor plugin from https://github.com/super-juejue/antigravity_monitor_mcp.git: clone it into ~/.gemini/config/plugins/antigravity-monitor, verify Node.js >= 22.5, run `npm install && npm run build`, and refresh the `antigravity-monitor_monitor` MCP server so I can open Usage Monitor from the sidebar.
+```
+
+### 2. Manual Install
+
 ```bash
 mkdir -p ~/.gemini/config/plugins
 git clone https://github.com/super-juejue/antigravity_monitor_mcp.git ~/.gemini/config/plugins/antigravity-monitor
@@ -52,9 +62,7 @@ npm install && npm run build
 Antigravity Desktop auto-discovers plugins under `~/.gemini/config/plugins/`—no config file edits needed.
 
 <details>
-<summary><strong>Alternative install methods (Developer Symlink / Chat Prompt)</strong></summary>
-
-#### Developer install (clone anywhere)
+<summary><strong>Developer install (clone anywhere + symlink / copy)</strong></summary>
 
 ```bash
 git clone https://github.com/super-juejue/antigravity_monitor_mcp.git
@@ -65,12 +73,6 @@ npm run install:plugin       # Symlink into ~/.gemini/config/plugins/antigravity
 # or
 npm run install:plugin:copy  # Copy standalone bundle
 ```
-
-#### Install via Antigravity Chat
-
-Paste into Antigravity Desktop:
-
-> Clone `https://github.com/super-juejue/antigravity_monitor_mcp.git` into `~/.gemini/config/plugins/antigravity-monitor`, run `npm install && npm run build`, and refresh MCP servers.
 
 </details>
 
